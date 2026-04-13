@@ -75,6 +75,7 @@
       border-radius: 10px;
       cursor: pointer;
       font-size: 14px;
+      transition: 0.2s;
     }
 
     button:hover {
@@ -94,7 +95,6 @@
       border-radius: 10px;
       box-shadow: 0 3px 8px rgba(0,0,0,0.1);
     }
-
   </style>
 </head>
 
@@ -107,7 +107,7 @@
 <div class="container">
 
   <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+    <img src="images/monstera.jpg">
     <div class="content">
       <div class="price">$10 / día</div>
       <h3>Monstera</h3>
@@ -116,7 +116,7 @@
   </div>
 
   <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+    <img src="images/cactus.jpg">
     <div class="content">
       <div class="price">$5 / día</div>
       <h3>Cactus</h3>
@@ -125,7 +125,25 @@
   </div>
 
   <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+    <img src="images/lyriata.jpg">
+    <div class="content">
+      <div class="price">$12 / día</div>
+      <h3>Lyrata</h3>
+      <button onclick="rent('Lyrata - $12')">Alquilar</button>
+    </div>
+  </div>
+
+  <div class="plant">
+    <img src="images/helecho-boston.jpg">
+    <div class="content">
+      <div class="price">$9 / día</div>
+      <h3>Helecho Boston</h3>
+      <button onclick="rent('Helecho Boston - $9')">Alquilar</button>
+    </div>
+  </div>
+
+  <div class="plant">
+    <img src="images/pothos.jpg">
     <div class="content">
       <div class="price">$7 / día</div>
       <h3>Pothos</h3>
@@ -134,29 +152,11 @@
   </div>
 
   <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+    <img src="images/sansevieria.jpg">
     <div class="content">
       <div class="price">$8 / día</div>
       <h3>Sansevieria</h3>
       <button onclick="rent('Sansevieria - $8')">Alquilar</button>
-    </div>
-  </div>
-
-  <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
-    <div class="content">
-      <div class="price">$12 / día</div>
-      <h3>Ficus Lyrata</h3>
-      <button onclick="rent('Ficus Lyrata - $12')">Alquilar</button>
-    </div>
-  </div>
-
-  <div class="plant">
-    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
-    <div class="content">
-      <div class="price">$9 / día</div>
-      <h3>Helecho Boston</h3>
-      <button onclick="rent('Helecho Boston - $9')">Alquilar</button>
     </div>
   </div>
 
