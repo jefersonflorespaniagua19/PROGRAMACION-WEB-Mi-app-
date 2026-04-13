@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PlantRent 🌿</title>
+  <style>
+    body { font-family: Arial; text-align: center; background:#f0fff0; }
+    button { padding:10px; margin:5px; cursor:pointer; }
+    .plant { border:1px solid green; margin:10px; padding:10px; display:inline-block; }
+  </style>
+</head>
+<body>
+
+<h1>🌿 PlantRent - Alquila tus plantas</h1>
+
+<div class="plant">
+  <h3>Monstera</h3>
+  <button onclick="rent('Monstera')">Alquilar</button>
+</div>
+
+<div class="plant">
+  <h3>Cactus</h3>
+  <button onclick="rent('Cactus')">Alquilar</button>
+</div>
+
+<div class="plant">
+  <h3>Pothos</h3>
+  <button onclick="rent('Pothos')">Alquilar</button>
+</div>
+
+<hr>
+
+<h2>📦 Alquileres</h2>
+<div id="list"></div>
+
+<script>
+async function rent(plant) {
+  await fetch("/api/rent", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ plant })
+  });
+
+  load();
+}
+
+async function load() {
+  const res = await fetch("/api/rentals");
+  const data = await res.json();
+
+  document.getElementById("list").innerHTML =
+    data.map(r => `<p>${r.plant} - ${r.date}</p>`).join("");
+}
+
+load();
+</script>
+
+</body>
+</html>
